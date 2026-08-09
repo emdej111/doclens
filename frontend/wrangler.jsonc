@@ -1,0 +1,5 @@
+{
+  // Nitro reads this file at build time and adds the entry point and assets itself.
+  "name": "doclens",
+  "compatibility_date": "2026-12-01"
+}
